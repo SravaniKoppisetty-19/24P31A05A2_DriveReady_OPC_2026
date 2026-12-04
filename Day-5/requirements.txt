@@ -1,0 +1,12 @@
+sentence-transformers
+faiss-cpu
+numpy
+pymupdf
+pytesseract
+Pillow
+groq
+python-dotenv
+chromadb
+langchain
+langchain-groq
+langgraph
